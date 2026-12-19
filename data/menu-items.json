@@ -1,0 +1,7 @@
+[
+  { "short_name": "L1", "name": "Kung Pao Chicken", "description": "Spicy chicken with peanuts and vegetables", "price_small": "$10.95", "price_large": "$14.95", "category": "L" },
+  { "short_name": "L2", "name": "Beef with Broccoli", "description": "Tender beef stir-fried with fresh broccoli", "price_small": "$11.95", "price_large": "$15.95", "category": "L" },
+  { "short_name": "D1", "name": "Peking Duck", "description": "Crispy duck with pancakes and hoisin sauce", "price_small": "", "price_large": "$28.95", "category": "D" },
+  { "short_name": "S1", "name": "Salmon Roll", "description": "Fresh salmon and rice", "price_small": "$6.50", "price_large": "$9.50", "category": "S" },
+  { "short_name": "A1", "name": "Spring Rolls (4)", "description": "Crispy vegetable spring rolls", "price_small": "$4.95", "price_large": "", "category": "A" }
+]

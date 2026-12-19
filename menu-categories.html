@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu Categories - David Chu's China Bistro</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-default">
+    <div class="container">
+      <div class="navbar-header"><a href="index.html" class="navbar-brand"><h1>David Chu's China Bistro</h1></a></div>
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="menu-categories.html">Menu</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2 class="text-center">Menu Categories</h2>
+    <div class="text-center">(Prices are subject to change without notice)</div>
+    <section id="menu-categories-title" class="row"></section>
+
+    <section class="row" id="menu-item-tiles"></section>
+
+    <div id="menu-items-loading" class="text-center">Loading menu items...</div>
+  </main>
+
+  <footer class="panel-footer">
+    <div class="container text-center">&copy; Copyright David Chu's China Bistro 2026</div>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/ajax-utils.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      loadMenuCategories('#menu-categories-title');
+    });
+  </script>
+</body>
+</html>
+

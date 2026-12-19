@@ -1,0 +1,6 @@
+[
+  { "name": "Lunch", "short_name": "L", "special_instructions": "Served with soup or egg roll" },
+  { "name": "Dinner", "short_name": "D", "special_instructions": "Served family style" },
+  { "name": "Sushi", "short_name": "S", "special_instructions": "Fresh daily" },
+  { "name": "Appetizers", "short_name": "A", "special_instructions": "Perfect to share" }
+]
